@@ -1,0 +1,22 @@
+{
+  "name": "Go Docker Dev",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "go-app",
+  "workspaceFolder": "/app",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "[go]": {
+          "editor.formatOnSave": true,
+          "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+          },
+          "editor.defaultFormatter": "golang.go"
+        },
+        "go.toolsManagement.autoUpdate": true,
+        "go.useLanguageServer": true
+      },
+      "extensions": ["golang.go"]
+    }
+  }
+}
